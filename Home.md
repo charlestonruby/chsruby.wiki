@@ -6,4 +6,5 @@ http://goo.gl/qnXmgw - How I learned Rails by Scott Olmsted
 
 http://goo.gl/N0Oqj9 - Installing Vendor Assets with Bower by Malachi Gray
 
-http://goo.gl/RfysKk - Vanity Urls by Will Holt
+http://goo.gl/edEU5J - Vanity Urls without a gem by Will Holt
+
